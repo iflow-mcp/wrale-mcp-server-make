@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-make"
+name = "iflow-mcp_wrale_mcp-server-make"
 version = "0.3.1"
 description = "A Model Context Protocol server providing access to make functionality"
 readme = "README.md"
